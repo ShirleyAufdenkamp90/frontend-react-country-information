@@ -1,0 +1,122 @@
+@import url('https://googleapis.com');
+
+
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.container h2{
+    font-family: 'Fredoka', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    margin: 10px 0 35px 0;
+    text-align: center;
+}
+
+
+
+.fetch-button {
+    font-size: 26px;
+    font-weight: 700;
+    width: auto;
+    display: inline-block;
+    align-self: center;
+    background-color: #5677c5;
+    color: #ffffff;
+    border: none;
+    padding: 16px 48px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.country-list {
+    list-style: none;
+    padding: 0 15px 0 0;
+    margin: 0;
+    width: 100%;
+    max-height: 450px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 40px;
+    row-gap: 18px;
+}
+
+
+
+.blue{
+    color: blue;
+}
+
+.green{
+    color: green;
+}
+
+.red{
+    color: red;
+}
+
+.orange{
+    color: orange;
+}
+
+.purple{
+    color: purple;
+}
+
+.flag {
+    width: 20px;
+    margin: 0 10px 0 0;
+}
+
+
+.country-search h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    margin: 10px 0 35px 0;
+    text-align: center;
+}
+
+.search-bar {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 12px 16px;
+    font-size: 16px;
+    color: #333333;
+    border: 1.5px solid #888888;
+    border-right: none; /* Voorkomt een dubbele lijn tussen input en knop */
+    border-radius: 6px 0 0 6px; /* Alleen links afgeronde hoeken */
+    outline: none;
+    width: auto;
+}
+
+.search-bar button {
+    background-color: #5677c5;
+    color: #111111;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    border: 1.5px solid #5677c5;
+    border-radius: 0 6px 6px 0;
+    padding: 0 24px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
